@@ -6,6 +6,8 @@
 
 这是一个 **Claude Code / Claude agent skill**，底层用 [surge.sh](https://surge.sh)（免费静态托管）。
 
+> ⚠️ **公网托管**：内容发布到公网 surge.sh，**任何拿到链接的人都能访问**（免费版无访问控制）。请勿用于敏感或公司内部资料。
+
 ## 安装
 
 克隆到你的 skills 目录即可：
